@@ -85,6 +85,9 @@ Not yet run against the real download services or a real client (see the PR for 
   (An optional Steam sign-in action existed in early versions; it was removed because nothing needs it.)
 - Not yet verified: running on Unraid; the published ghcr image from CI; password-protected join; long-running stability.
 
+## Support
+If you like Kosmos, you can [support it on Ko-fi](https://ko-fi.com/thesingularis).
+
 ## Dev
 `pip install -r requirements-dev.txt && pytest -q` then `PANEL_PASSWORD=devpassword PANEL_DATA=./data python -m panel.main`.
 Add `PANEL_DEMO=1` to get a fake "Demo game" that installs in seconds, handy for trying the UI.
