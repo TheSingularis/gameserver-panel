@@ -6,6 +6,8 @@
   <Network>host</Network>
   <Privileged>false</Privileged>
   <Support>https://github.com/TheSingularis/gameserver-panel</Support>
+  <DonateText>Support Kosmos on Ko-fi</DonateText>
+  <DonateLink>https://ko-fi.com/thesingularis</DonateLink>
   <Overview>Kosmos: web control panel (start/stop/update/configure/console) for game servers. First module: The Ship: Remasted. Keep the panel port LAN-only; only forward the game ports.</Overview>
   <Category>GameServers: Tools:</Category>
   <Config Name="Watchtower" Target="com.centurylinklabs.watchtower.enable" Default="true" Description="Label so Watchtower (--label-enable) keeps this container updated" Type="Label" Display="advanced" Required="false">true</Config>
